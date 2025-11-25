@@ -1,0 +1,7 @@
+{
+  "name": "VACS - Elite Access",
+  "description": "Luxury Vehicle Access Control System with AI License Plate Recognition",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
